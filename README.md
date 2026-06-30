@@ -23,7 +23,6 @@ ScreenShot 👇
 
 ![image](./Demo%20pic.jpg)
 
-here the website is hosted : https://amazon-clone008.netlify.app/
 
 ## Usage
 
@@ -42,14 +41,6 @@ If you're interested in contributing to this project, follow these steps:
 3. Commit your changes: `git commit -m 'Add new feature'`.
 4. Push to the branch: `git push origin feature-name`.
 5. Submit a pull request.
-
-Let's code together! 💻🚀
-
-
-## Authors
-
-- [@Arnabjk008](https://www.github.com/xensen008)
-- [bio links](https://xensen008.bio.link)
 
 
 ## Acknowledgements
